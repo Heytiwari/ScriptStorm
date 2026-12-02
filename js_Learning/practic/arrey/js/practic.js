@@ -1,28 +1,48 @@
 let array = [10, 20, 30, 40, 50];
 let name = ["Rajan", "sneh", "Jaymit", "Jainesh"];
 
-// let length = array.length;
+// array.copyWithin(0, 1, 3);
 console.log(array);
 
-array.push(60, 70);  // add new element in last array
-
-console.log(array);
-
-array.pop();
-console.log(array);
-
-array.unshift(5,50)
-console.log(array);
-
-array.shift();
-array.shift();
-console.log(array);
-
-array.pop();
+array.push(60, 70, 80, 90, 100);
 console.log(array);
 
 let marge = array.concat(name);
 console.log(marge);
+
+let result = marge.slice(10, 14);
+console.log(result);
+
+result.splice(0, 0, "Mohit", "Ranjan");
+console.log(result);
+
+marge.splice(2,1);
+
+console.log(result.toString(result));
+
+
+// let length = array.length;
+// console.log(array);
+
+// array.push(60, 70);
+// console.log(array);
+
+// array.pop();
+// console.log(array);
+
+// array.unshift(5,50)
+// console.log(array);
+
+// array.shift();
+// array.shift();
+// console.log(array);
+
+// array.pop();
+// console.log(array);
+
+// let marge = array.concat(name);
+// console.log(marge);
+
 
 
 
