@@ -1,0 +1,49 @@
+let array = [10, 20, 30, 40, 50];
+let name = ["Rajan", "sneh", "Jaymit", "Jainesh"];
+
+// let length = array.length;
+console.log(array);
+
+array.push(60, 70);  // add new element in last array
+
+console.log(array);
+
+array.pop();
+console.log(array);
+
+array.unshift(5,50)
+console.log(array);
+
+array.shift();
+array.shift();
+console.log(array);
+
+array.pop();
+console.log(array);
+
+let marge = array.concat(name);
+console.log(marge);
+
+
+
+// console.log(length);
+
+
+
+// console.log(array.at(0));
+
+// console.log(array.join(" + "));
+
+
+
+// for (let i = 0; i < array.length; i++) {
+//     console.log(array[i]);
+    
+    
+// }
+
+// for (let i = 0; i < array.length; i++) {
+//     const element = array[i];
+//     console.log(array.toString(array[i]));
+    
+// }
