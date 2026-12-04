@@ -67,3 +67,24 @@ console.log(result.toString(result));
 //     console.log(array.toString(array[i]));
     
 // }
+
+let numbers = [10, 20, 30, 40, 50];
+
+// forEach
+numbers.forEach((value) => {
+    console.log(value);
+});
+
+// map
+let double = numbers.map((value) => {
+    return value * 2;
+});
+
+console.log(double);
+
+// filter
+let even = numbers.filter((value) => {
+    return value % 2 === 0;
+});
+
+console.log(even);
