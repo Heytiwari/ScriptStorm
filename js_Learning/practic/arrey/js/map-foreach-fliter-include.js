@@ -23,4 +23,16 @@ console.log(numbers);
 // console.log(newForEach);
 
 
+const voted = numbers.filter((age) => {
+
+    if (age >= 18) {
+        console.log(`you are voted.`);
+        
+    }
+});
+
+// console.log(voted);
+
+
+
 
