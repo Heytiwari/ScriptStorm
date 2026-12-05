@@ -1,5 +1,5 @@
-let numbers = [10,20,30,40, 35, 45];
-console.log(numbers);
+let numbers = [10, 20, 30, 40]
+// console.log(numbers);
 
 
 // let result = numbers.includes(20);
@@ -26,9 +26,9 @@ console.log(numbers);
 const voted = numbers.filter((age) => {
 
     if (age >= 18) {
-        console.log(`you are voted.`);
-        
+        console.log(`you are voted.`);   
     }
+    // (age >= 18)?console.log(`you are eligible for vote.`) : console.log(`you are not eligible for vote.`);   
 });
 
 // console.log(voted);
