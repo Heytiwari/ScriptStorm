@@ -4,7 +4,7 @@
     => Array is  Data Structure. Collection of multiple element for different different datatype.
 
     =>  Array index is start from zero(0).
-    => Array created bt [] squire brackets.
+    => Array created by [] squire brackets.
 
 
     => There are two types of Array.
