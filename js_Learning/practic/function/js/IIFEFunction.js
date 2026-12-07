@@ -21,14 +21,29 @@
 // console.log(sum2);
 
 
-const arthmatic = ((a, b) => {
-    return {
-        addition: a + b,
-        subtraction: a - b,
-        multiplication: a * b,
-        division: a / b,
-        modulus: a % b
-    };
-})(10, 20);
+// const arthmatic = ((a, b) => {
+//     return {
+//         addition: a + b,
+//         subtraction: a - b,
+//         multiplication: a * b,
+//         division: a / b,
+//         modulus: a % b
+//     };
+// })(10, 20);
 
-console.log(arthmatic);
+// console.log(arthmatic);
+
+const math = ((a, b) => {
+    function add (a, b){
+        return a + b;
+    }
+    // add();
+    function sub (a, b){
+        return a - b;
+    }
+    // sub();
+    function mul (a, b){
+        return a * b;
+    }
+    // mul();
+})(10, 20);
