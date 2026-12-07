@@ -30,6 +30,10 @@ let studentDetails = {
 
 console.log(studentDetails);
 
+studentDetails.fathername = "Madhusudan Tiwari";
+
+delete studentDetails.fathername;
+
 document.write(
     `<div>
         <div>
@@ -46,3 +50,13 @@ document.write(
         </div>
     </div>`
 );
+
+let objKeyArray = Object.keys(studentDetails);
+
+console.log(objKeyArray);
+
+let objValueArray = Object.values(studentDetails);
+
+console.log(objValueArray);
+
+
