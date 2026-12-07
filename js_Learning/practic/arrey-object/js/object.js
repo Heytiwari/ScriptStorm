@@ -82,6 +82,7 @@ console.log(result);
 
 // console.log(objValueArray);
 
+log
 
 
 
