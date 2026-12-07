@@ -28,35 +28,63 @@ let studentDetails = {
     joinDate: new Date(Date.now())
 }
 
-console.log(studentDetails);
+
+
+
+
+
+// console.log(studentDetails);
 
 studentDetails.fathername = "Madhusudan Tiwari";
 
 delete studentDetails.fathername;
 
-document.write(
-    `<div>
-        <div>
-            <h4> ${studentDetails.fName.toUpperCase()} ${studentDetails.mName.toUpperCase()} ${studentDetails.lName.toUpperCase()}</h4>
-            <p><strong>GRID :</strong> ${studentDetails.GRID}</p>
-        </div>
-        <div>
-            <p><strong>Email :</strong> ${studentDetails.email}</p>
-            <p><strong>Contact :</strong> ${studentDetails.phone}</p>
-            <p><strong>Course :</strong> ${studentDetails.course}</p>
-            <p><strong>Plased :</strong> ${studentDetails.course ? "Sucess" : "Pending"}</p>
-            <p><strong>NSDC :</strong> ${studentDetails.course ? "Completed" : "Pending"}</p>
-            <p><strong>NSDC :</strong> ${studentDetails.joinDate}</p>
-        </div>
-    </div>`
-);
 
-let objKeyArray = Object.keys(studentDetails);
 
-console.log(objKeyArray);
 
-let objValueArray = Object.values(studentDetails);
+// let result = Object.entries(studentDetails).flat();
+// console.log(result);
 
-console.log(objValueArray);
+
+// let result = Object.entries(studentDetails).flat();
+// console.log(result);
+
+
+let student = [["fName", "Rajan"], ["lName", "Tiwari"], ["age", 30], ["course", "Software Engineer"]];
+
+let result = Object.fromEntries(student);
+console.log(result);
+
+
+// document.write(
+//     `<div>
+//         <div>
+//             <h4> ${studentDetails.fName.toUpperCase()} ${studentDetails.mName.toUpperCase()} ${studentDetails.lName.toUpperCase()}</h4>
+//             <p><strong>GRID :</strong> ${studentDetails.GRID}</p>
+//         </div>
+//         <div>
+//             <p><strong>Email :</strong> ${studentDetails.email}</p>
+//             <p><strong>Contact :</strong> ${studentDetails.phone}</p>
+//             <p><strong>Course :</strong> ${studentDetails.course}</p>
+//             <p><strong>Plased :</strong> ${studentDetails.course ? "Sucess" : "Pending"}</p>
+//             <p><strong>NSDC :</strong> ${studentDetails.course ? "Completed" : "Pending"}</p>
+//             <p><strong>NSDC :</strong> ${studentDetails.joinDate}</p>
+//         </div>
+//     </div>`
+// );
+
+// let objKeyArray = Object.keys(studentDetails);
+
+// console.log(objKeyArray);
+// console.log(objKeyArray.length);
+
+// let objValueArray = Object.values(studentDetails);
+
+// console.log(objValueArray);
+
+
+
+
+
 
 
