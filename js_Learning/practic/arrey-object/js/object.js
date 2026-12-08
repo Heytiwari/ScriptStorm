@@ -42,7 +42,7 @@ delete studentDetails.fathername;
 
 
 
-// let result = Object.entries(studentDetails).flat();
+// let result = Object.entries(studentDetails);
 // console.log(result);
 
 
