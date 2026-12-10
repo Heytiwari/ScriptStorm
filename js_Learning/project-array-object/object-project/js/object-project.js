@@ -178,6 +178,11 @@ function calculateResult() {
     }
 }
 
+// 7. Find Topper
+function findTopper(params) {
+    
+}
+
 // 8. THIS KEYWORD
 // Calling Method Inside Student Object
 
