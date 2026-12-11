@@ -3,7 +3,7 @@
 
 let arr = [10, 11, 21, 20, 30, 35];
 
-let sum = 0;
+let sum = 0; // 10 + 20 + 30 = 60 
 
 for (let i = 0; i < arr.length; i++) {
     
