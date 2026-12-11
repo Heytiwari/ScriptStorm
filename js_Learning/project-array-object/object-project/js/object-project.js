@@ -5,12 +5,12 @@
 let students = [
     {
         id: 101,
-        name: "Rahul",
+        name: "Ranjan",
         age: 20,
         course: "JavaScript",
-        marks: 78,
+        marks: 88,
 
-        displayStudentsDetails: function () {
+        studentsDetails: function () {
             console.log("Student ID: ", this.id);
             console.log("Student Name: ", this.name);
             console.log("Student Age: ", this.age);
@@ -21,12 +21,12 @@ let students = [
 
     {
         id: 102,
-        name: "Priya",
-        age: 19,
+        name: "Dinesh",
+        age: 18,
         course: "Web Devlopment",
-        marks: 85,
+        marks: 65,
 
-        displayStudentsDetails: function () {
+        studentsDetails: function () {
             console.log("Student ID: ", this.id);
             console.log("Student Name: ", this.name);
             console.log("Student Age: ", this.age);
@@ -37,12 +37,12 @@ let students = [
 
     {
         id: 103,
-        name: "Amit",
-        age: 21,
+        name: "Shivam",
+        age: 28,
         course: "Software Development",
-        marks: 62,
+        marks: 69,
 
-        displayStudentsDetails: function () {
+        studentsDetails: function () {
             console.log("Student ID: ", this.id);
             console.log("Student Name: ", this.name);
             console.log("Student Age: ", this.age);
@@ -72,7 +72,7 @@ function addStudent(id, name, age, course, marks) {
         course: course,
         marks: marks,
 
-        displayStudentsDetails: function () {
+        studentsDetails: function () {
             console.log("Student ID: ", this.id);
             console.log("Student Name: ", this.name);
             console.log("Student Age: ", this.age);
@@ -126,7 +126,7 @@ function deleteStudent(id) {
 
 // 4. Display Stdents
 
-function displayStudentsDetails() {
+function studentsDetails() {
 
     console.log(`\nALL STUDENTS DETAILS`);
 
@@ -179,8 +179,25 @@ function calculateResult() {
 }
 
 // 7. Find Topper
-function findTopper(params) {
+function findTopper() {
     
+    let topper = students[0];
+
+    for(let student of students){
+
+        if (student.marks > topper.marks) {
+            topper = student;
+        }
+    }
+
+    console.log(`\n======= Student Topper =======`);
+
+    console.log(`ID: ${topper.id}`);
+    console.log(`Name: ${topper.name}`);
+    console.log(`Age: ${topper.age}`);
+    console.log(`Course: ${topper.course}`);
+    console.log(`Marks: ${topper.marks}`);
+       
 }
 
 // 8. THIS KEYWORD
@@ -191,7 +208,7 @@ function showStudentDetails(id) {
 
         if (students.id === id) {
 
-            student.displayStudentsDetails();
+            student.studentsDetails();
             return;
         }
     }
@@ -202,19 +219,25 @@ function showStudentDetails(id) {
 console.log("===== STUDENT MANAGEMENT SYSTEM =====");
 
 // Display All Students
-displayStudentsDetails();
+studentsDetails();
 
 // Add New Student
 addStudent(104, "Rajan", 26, "Programmer", 90);
 
+// Display All updated Students
+studentsDetails();
+
 // Update Student
 updateStudent(101, "Rahul Kumar", "JavaScript", 88);
+
+// Display All updated Students
+studentsDetails();
 
 // Delete Student
 deleteStudent(101);
 
 // Display All updated Students
-displayStudentsDetails();
+studentsDetails();
 
 // DISPLAY OBJECT DETAILS
 displayObjectDetails(102);
@@ -224,6 +247,9 @@ calculateResult();
 
 // Find Topper
 findTopper();
+
+// Display All updated Students
+studentsDetails();
 
 // Show Details Using this Keyword
 showStudentDetails(101);
