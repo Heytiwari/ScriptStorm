@@ -11,11 +11,11 @@ let students = [
         marks: 88,
 
         studentsDetails: function () {
-            console.log("Student ID: ", this.id);
-            console.log("Student Name: ", this.name);
-            console.log("Student Age: ", this.age);
-            console.log("Student Course: ", this.course);
-            console.log("Student Marks: ", this.marks);
+            document.write(`<br> Student ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : ${this.id} <br>`);
+            document.write(`Student Name &nbsp;&nbsp;&nbsp;: ${this.name} <br>`);
+            document.write(`Student Age &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: ${this.age} <br>`);
+            document.write(`Student Course &nbsp;: ${this.course} <br>`);
+            document.write(`Student Marks &nbsp;&nbsp;: ${this.marks} <br><br>`);
         }
     },
 
@@ -27,11 +27,11 @@ let students = [
         marks: 65,
 
         studentsDetails: function () {
-            console.log("Student ID: ", this.id);
-            console.log("Student Name: ", this.name);
-            console.log("Student Age: ", this.age);
-            console.log("Student Course: ", this.course);
-            console.log("Student Marks: ", this.marks);
+            document.write(`<br> Student ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : ${this.id} <br>`);
+            document.write(`Student Name &nbsp;&nbsp;&nbsp;: ${this.name} <br>`);
+            document.write(`Student Age &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: ${this.age} <br>`);
+            document.write(`Student Course &nbsp;: ${this.course} <br>`);
+            document.write(`Student Marks &nbsp;&nbsp;: ${this.marks} <br> <br>`);
         }
     },
 
@@ -43,11 +43,11 @@ let students = [
         marks: 69,
 
         studentsDetails: function () {
-            console.log("Student ID: ", this.id);
-            console.log("Student Name: ", this.name);
-            console.log("Student Age: ", this.age);
-            console.log("Student Course: ", this.course);
-            console.log("Student Marks: ", this.marks);
+            document.write(`<br> Student ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : ${this.id} <br>`);
+            document.write(`Student Name &nbsp;&nbsp;&nbsp;: ${this.name} <br>`);
+            document.write(`Student Age &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: ${this.age} <br>`);
+            document.write(`Student Course &nbsp;: ${this.course} <br>`);
+            document.write(`Student Marks &nbsp;&nbsp;: ${this.marks} <br><br>`);
         }
     }
 ];
@@ -60,7 +60,7 @@ function addStudent(id, name, age, course, marks) {
 
     for (let student of students) {
         if (student.id === id) {
-            console.log(`Duplicate ID`);
+            document.write(`Duplicate ID`);
             return;
         }
     }
@@ -73,18 +73,18 @@ function addStudent(id, name, age, course, marks) {
         marks: marks,
 
         studentsDetails: function () {
-            console.log("Student ID: ", this.id);
-            console.log("Student Name: ", this.name);
-            console.log("Student Age: ", this.age);
-            console.log("Student Course: ", this.course);
-            console.log("Student Marks: ", this.marks);
+            document.write(`<br> Student ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : ${this.id} <br>`);
+            document.write(`Student Name &nbsp;&nbsp;&nbsp;: ${this.name} <br>`);
+            document.write(`Student Age &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: ${this.age} <br>`);
+            document.write(`Student Course &nbsp;: ${this.course} <br>`);
+            document.write(`Student Marks &nbsp;&nbsp;: ${this.marks} <br><br>`);
         }
 
     };
 
     students.push(newStudent);
 
-    console.log(`Student Added Successfully!`);
+    document.write(`<br> Student Added Successfully! <br>`);
 }
 
 // 2. UPDATE STUDENT
@@ -96,12 +96,12 @@ function updateStudent(id, name, course, marks) {
             student.course = course;
             student.marks = marks;
 
-            console.log(`Student Updated Successfully!`);
+            document.write(`<br> Student Updated Successfully! <br>`);
             return;
         }
     }
 
-    console.log(`Student Not Found!`);
+    document.write(`<br> Student Not Found! <br>`);
 
 }
 
@@ -116,63 +116,90 @@ function deleteStudent(id) {
 
             students.splice(i, 1);
 
-            console.log(`Student Deleted Successfully!`);
+            document.write(`<br> Student Deleted Successfully! <br>`);
             return;
         }
 
     }
-    console.log("Student Not Found!");
+    document.write("<br> Student Not Found! <br>");
 }
 
 // 4. Display Stdents
 
 function studentsDetails() {
 
-    console.log(`\nALL STUDENTS DETAILS`);
+    document.write(`<br> ALL STUDENTS DETAILS <br>`);
 
     for (let student of students) {
-        console.log(`------------------------`);
-        console.log("ID\t\t: ", student.id);
-        console.log("Name\t: ", student.name);
-        console.log("Age\t\t: ", student.age);
-        console.log("Course\t: ", student.course);
-        console.log("Marks\t: ", student.marks);
+        document.write(`------------------------ <br>`);
+        document.write(`ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:  ${student.id} <br>`);
+        document.write(`Name &nbsp;&nbsp;&nbsp;: ${student.name} <br>`);
+        document.write(`Age&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: ${student.age} <br>`);
+        document.write(`Course &nbsp;: ${student.course} <br>`);
+        document.write(`Marks &nbsp;&nbsp: ${student.marks} <br>`);
 
     }
 }
 
 // 5. DISPLAY OBJECT DETAILS
 
+// function displayObjectDetails(id) {
+
+//     document.write(`<br> STUDENT OBJECT DETAILS <br>`);
+
+//     for (let student of students) {
+//         if (student.id === id) {
+//         //    document.write(`${student.studentsDetails()}`);
+//         student.studentsDetails();
+//         return;
+           
+//         }
+//     }
+//     document.write("Student Not Found!");
+// }
+
 function displayObjectDetails(id) {
 
-    console.log(`\nSTUDENT OBJECT DETAILS`);
+    document.write(`<br> STUDENT OBJECT DETAILS <br>`);
+    document.write(`------------------------ <br>`);
 
     for (let student of students) {
+
         if (student.id === id) {
+
             for (let key in student) {
-                console.log(`${key} : ${student[key]}`);
+
+                if (typeof student[key] !== "function") {
+
+                    let label = key === "id" ? "Student ID" : "Student " + key.charAt(0).toUpperCase() + key.slice(1);
+
+                    document.write(label.padEnd(7) + " : " + student[key] + "<br>");
+                }
             }
+
             return;
         }
     }
-    console.log("Student Not Found!");
+
+    document.write("Student Not Found!");
 }
 
 // 6. RESULT CALCULATION
 
 function calculateResult() {
 
-    console.log("STUDENT RESULTS");
+    document.write(`<br> STUDENT RESULTS <br>`);
+    document.write(`------------------------ <br>`);
 
     for (let student of students) {
 
         if (student.marks >= 35) {
 
-            console.log(`${student.name}\t: Pass`);
+            document.write(`${student.name} : Pass <br>`);
 
         } else {
 
-            console.log(`${student.name}\t: Fail`);
+            document.write(`${student.name} : Fail <br>`);
 
         }
     }
@@ -190,13 +217,14 @@ function findTopper() {
         }
     }
 
-    console.log(`\n======= Student Topper =======`);
+    document.write(`<br> STUDENT TOPPER <br>`);
+    document.write(`------------------------ <br>`);
 
-    console.log(`ID: ${topper.id}`);
-    console.log(`Name: ${topper.name}`);
-    console.log(`Age: ${topper.age}`);
-    console.log(`Course: ${topper.course}`);
-    console.log(`Marks: ${topper.marks}`);
+    document.write(`ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: ${topper.id} <br>`);
+    document.write(`Name &nbsp;&nbsp;&nbsp;: ${topper.name} <br>`);
+    document.write(`Age &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: ${topper.age} <br>`);
+    document.write(`Course &nbsp;: ${topper.course} <br>`);
+    document.write(`Marks &nbsp;&nbsp;: ${topper.marks} <br>`);
        
 }
 
@@ -214,9 +242,9 @@ function showStudentDetails(id) {
     }
 }
 
-// console.log(students);
+// document.write(students);
 
-console.log("===== STUDENT MANAGEMENT SYSTEM =====");
+document.write("===== STUDENT MANAGEMENT SYSTEM ===== <br>");
 
 // Display All Students
 studentsDetails();
@@ -240,7 +268,7 @@ deleteStudent(101);
 studentsDetails();
 
 // DISPLAY OBJECT DETAILS
-displayObjectDetails(102);
+displayObjectDetails(103);
 
 // Calculate Pass / Fail
 calculateResult();
