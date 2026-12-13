@@ -16,14 +16,20 @@ array-project/
 │   ├── q2.js
 │   ├── q3.js
 │   ├── q4.js
-│   └── q5.js
+│   ├── q5.js
+│   ├── q6.js
+│   ├── q7.js
+│   └── q8.js
 │
 ├── screenshorts/
 │   ├── q1.png
 │   ├── q2.png
 │   ├── q3.png
 │   ├── q4.png
-│   └── q5.png
+│   ├── q5.png
+│   ├── q6.png
+│   ├── q7.png
+│   └── q8.png
 │
 ├── index.html
 └── README.md
