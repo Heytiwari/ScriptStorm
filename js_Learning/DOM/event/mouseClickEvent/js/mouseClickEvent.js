@@ -26,9 +26,17 @@
 //     alert("Are you sure....");
 // })
 
-let submitBtn = document.querySelector("#submit-btn");
+const submitBtn = document.querySelector("#submit-btn");
+const msg = document.querySelector("#msg");
 
-submitBtn.addEventListener("click", () => {
-    // submitBtn.innerText = "Form Submited Successfully..";
-    document.write(`Form Submited Successfully..`);
-})
+submitBtn.addEventListener("click", (event) => {
+    event.preventDefault();
+    msg.innerHTML = "Form Submited Successfully..";
+    // document.write(`Form Submited Successfully..`);
+});
+
+
+
+
+
+    
