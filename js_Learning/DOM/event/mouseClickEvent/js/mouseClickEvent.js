@@ -1,0 +1,34 @@
+// let submit = document.querySelector("#submit");
+
+// console.log(submit);
+
+// // submit.forEach((submit) => {
+// //         submit.style.color = "green";
+// //     });
+
+// submit.addEventListener("click", () => {
+//     // console.log("Submited Successfully...");
+    
+//     document.write("Submited Successfully...");
+//     submit.style.color = "green";
+// })
+
+
+// function btnClick() {
+//     const btnClick = document.getElementById("click");
+//     btnClick.innerText = "Clicked done....";
+// }
+
+
+// let alertBtn = document.querySelector('#alert-btn');
+
+// alertBtn.addEventListener("click", () => {
+//     alert("Are you sure....");
+// })
+
+let submitBtn = document.querySelector("#submit-btn");
+
+submitBtn.addEventListener("click", () => {
+    // submitBtn.innerText = "Form Submited Successfully..";
+    document.write(`Form Submited Successfully..`);
+})

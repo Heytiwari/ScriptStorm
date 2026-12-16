@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Click Event</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: grid;
+            place-items: center;
+            height: 100vh ;
+        }
+        .form{
+            width: 300px;
+            height: auto;
+            background-color: rgb(185, 184, 184);
+            padding: 20px;
+            border-radius: 10px;
+            
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        h2{
+            text-align: center;
+            color: white;
+        }
+        .text-box input{
+            border: none;
+            outline: none;
+            width: 100%;
+            background-color: rgb(185, 184, 184);
+            border-bottom: 2px solid white;
+            height: 30px;
+            
+        }
+        input::placeholder{
+            padding-left: 5px;
+            padding-bottom: 5px;
+        }
+        input[type="checkbox"]{
+            accent-color: red;
+        }
+        .check-box input{
+            margin-right: 5px;
+        }
+        .check-box{
+            color: grey;
+        }
+
+        a{
+            text-decoration: none;
+            text-align: center;
+            padding: 5px 10px;
+            border: 2px solid white;
+            border-radius: 50px;
+            color: white;
+            font-weight: bold;
+            letter-spacing: .5px;
+        }
+        a:hover{
+            background: white;
+            color: grey;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form">
+        <form action="">
+            <h2>SIGN UP FORM</h2>
+            <div class="text-box">
+                <input type="text" placeholder="Enter your gmail">
+            </div>
+            <div class="text-box">
+                <input type="password" placeholder="Password">
+            </div>
+            <div class="check-box">
+                <input type="checkbox">Are you agree?
+            </div>
+
+            <a id="submit-btn" href="">Submit</a>
+            
+        </form>
+    </div>
+
+    <script src="./js/mouseClickEvent.js"></script>
+</body>
+
+</html>
