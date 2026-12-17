@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="./css/style.css" type="text/css">
+</head>
+
+<body>
+    <div class="hero-section">
+        <div class="card">
+            <div class="main-container">
+                <div class="card-img">
+                    <img src="./img/pods.png" alt="" width="170px" height="150px">
+                    <span>25% OFF</span>
+                </div>
+
+                <div class="card-content">
+                    <div class="reviews">
+                        <span><i class="fa-solid fa-star"></i>4.5 (12K Review)</span>
+                        <a id="like" href=""><i class="fa-regular fa-heart"></i></a>
+                    </div>
+
+                    <h2>AirPods Pro</h2>
+                    <p>Adaptive Sound. All-Day Battery.</p>
+                    <div class="price">
+                        <span class="sell-price">
+                            ₹ 14,999
+                        </span>
+                        <span class="org-price">
+                            <del>₹19,999</del>
+                        </span>
+                        <span class="discount">25% OFF</span>
+                    </div>
+
+                    <div class="count">
+                        <a id="decrement" class="decrement" href="#"><i class="fa-solid fa-minus"></i></a>
+                        <span id="count">1</span>
+                        <a id="increment" class="increment" href="#"><i class="fa-solid fa-plus"></i></a>
+                    </div>
+
+                    <a id="cart-btn" href="#"><i class="fa-solid fa-cart-shopping"></i><span>Add to Cart</span><i
+                            class="fa-solid fa-angle-right"></i></a>
+
+                </div>
+            </div>
+            <div class="cart-info-details">
+                <div class="delivery">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <div class="delivery-content">
+                        <p>Free Delivery</p>
+                        <p>by Tomorrow</p>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="delivery">
+                    <i class="bi bi-shield-check"></i>
+                    <div class="delivery-content">
+                        <p>7 Days</p>
+                        <p>Return</p>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="delivery">
+                    <i class="fa-solid fa-medal"></i>
+                    <div class="delivery-content">
+                        <p>Best Quality</p>
+                        <p>Assured</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p id="msg"></p>
+    </div>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
