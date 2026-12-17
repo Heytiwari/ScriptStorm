@@ -24,6 +24,8 @@ decrement.addEventListener('click', () => {
     if (counter > 1) {
         count.innerText = counter - 1;
     }
+
+    document.getElementById('count').value = "";
 });
 
 increment.addEventListener('click', () => {
@@ -41,4 +43,5 @@ const cartBtn = document.querySelector('#cart-btn');
 
 cartBtn.addEventListener('click', () => {
     msg.innerHTML = "Add to cart Successfully...";
+     count.innerText = 1;
 });
