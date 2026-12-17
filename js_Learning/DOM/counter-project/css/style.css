@@ -102,6 +102,7 @@
 
 #like.active {
   color: red;
+  background-color: rgb(249, 204, 204);
 }
 
 .price {
