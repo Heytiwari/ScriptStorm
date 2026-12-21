@@ -79,3 +79,22 @@ btn.addEventListener('click', (e) => {
     msg.innerText = "Submited Successfully";
 
 });
+
+let secondBtn = document.querySelector("#second-btn");
+
+secondBtn.style.padding = "10px 30px";
+secondBtn.style.backgroundColor = "blue";
+secondBtn.style.color = "white";
+secondBtn.style.border = "none";
+secondBtn.style.borderRadius = "10px"
+
+secondBtn.addEventListener('mouseover', () => {
+    secondBtn.style.cursor = "pointer";
+    secondBtn.style.backgroundColor = "red"
+    secondBtn.style.transition = "all 1s ease";
+
+});
+
+secondBtn.addEventListener('mouseout', () => {
+    secondBtn.style.backgroundColor = "blue";
+});
