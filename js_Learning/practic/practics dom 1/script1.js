@@ -3,6 +3,7 @@ const colorBox = document.querySelector(".color-box");
 colorBox.style.width = "300px";
 colorBox.style.height = "200px";
 colorBox.style.border = "2px solid black";
+colorBox.style.borderRadius = "5px";
 
 let btnGroup = document.querySelector(".btn-group");
 
