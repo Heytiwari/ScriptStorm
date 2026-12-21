@@ -110,18 +110,19 @@ div.style.backgroundColor = "grey";
 div.style.borderRadius = "10px";
 
 div.addEventListener('mouseover', () => {
-    if (scale <= 2) {
-        scale += 0.1;
-        
-    }
-    div.style.scale = scale;
+    // if (scale <= 2) {
+    //     scale += 0.1;    
+    // }
+    // div.style.scale = scale;
     div.style.cursor = "pointer";
     div.style.backgroundColor = "red";
     div.style.transition = "all 1s ease";
+    div.style.width = "300px";
 });
 
 div.addEventListener('mouseout', () => {
     div.style.scale = "1";
     div.style.cursor = "pointer";
     div.style.backgroundColor = "grey";
+    div.style.width = "100px";
 });
