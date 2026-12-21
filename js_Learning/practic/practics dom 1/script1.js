@@ -1,0 +1,79 @@
+const colorBox = document.querySelector(".color-box");
+
+colorBox.style.width = "300px";
+colorBox.style.height = "200px";
+colorBox.style.border = "2px solid black";
+
+let btnGroup = document.querySelector(".btn-group");
+
+btnGroup.style.marginTop = "30px";
+btnGroup.style.display = "flex";
+btnGroup.style.justifyContent = "center";
+btnGroup.style.alignItem = "center";
+btnGroup.style.gap = "20px"
+
+
+let red = document.querySelector(".red");
+
+red.style.width = "30px";
+red.style.height = "30px";
+red.style.borderRadius = "50%";
+red.style.border = "none";
+red.style.backgroundColor = "red";
+red.style.cursor = "pointer";
+
+
+red.addEventListener('click', () => {
+    colorBox.style.backgroundColor = "red";
+    colorBox.style.border = "2px solid red";
+});
+
+
+let blue = document.querySelector(".blue")
+
+blue.style.width = "30px";
+blue.style.height = "30px";
+blue.style.borderRadius = "50%";
+blue.style.border = "none";
+blue.style.backgroundColor = "blue";
+blue.style.cursor = "pointer";
+
+blue.addEventListener('click', () => {
+    colorBox.style.backgroundColor = "blue";
+    colorBox.style.border = "2px solid blue";
+});
+
+let grey = document.querySelector(".grey")
+
+grey.style.width = "30px";
+grey.style.height = "30px";
+grey.style.borderRadius = "50%";
+grey.style.border = "none";
+grey.style.backgroundColor = "grey";
+grey.style.cursor = "pointer";
+
+grey.addEventListener('click', () => {
+    colorBox.style.backgroundColor = "grey";
+    colorBox.style.border = "2px solid grey";
+});
+
+let black = document.querySelector(".black")
+
+black.style.width = "30px";
+black.style.height = "30px";
+black.style.borderRadius = "50%";
+black.style.border = "none";
+black.style.backgroundColor = "black";
+black.style.cursor = "pointer";
+
+black.addEventListener('click', () => {
+    colorBox.style.backgroundColor = "black";
+    colorBox.style.border = "2px solid black";
+});
+
+
+// let body = document.querySelector("body");
+// body.addEventListener('click', () => {
+//     colorBox.style.backgroundColor = "transparent";
+//     // colorBox.style.border = "2px solid black";
+// });
