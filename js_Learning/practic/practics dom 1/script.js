@@ -14,7 +14,7 @@ console.log(heading);
 heading.id = 'heading1'; // replace id name
 console.log(heading);
 
-heading.setAttribute("id",'heading1 heading2'); // add extra id name
+heading.setAttribute("id", 'heading1 heading2'); // add extra id name
 console.log(heading);
 
 
@@ -75,7 +75,7 @@ btn.addEventListener('click', (e) => {
     btn.style.backgroundColor = "transparent";
     btn.style.border = "2px solid blue";
 
-   
+
     msg.innerText = "Submited Successfully";
 
 });
@@ -97,4 +97,31 @@ secondBtn.addEventListener('mouseover', () => {
 
 secondBtn.addEventListener('mouseout', () => {
     secondBtn.style.backgroundColor = "blue";
+});
+
+
+let div = document.querySelector("div");
+
+let scale = 1;
+div.style.width = "100px";
+div.style.height = "100px";
+div.style.margin = "100px";
+div.style.backgroundColor = "grey";
+div.style.borderRadius = "10px";
+
+div.addEventListener('mouseover', () => {
+    if (scale <= 2) {
+        scale += 0.1;
+        
+    }
+    div.style.scale = scale;
+    div.style.cursor = "pointer";
+    div.style.backgroundColor = "red";
+    div.style.transition = "all 1s ease";
+});
+
+div.addEventListener('mouseout', () => {
+    div.style.scale = "1";
+    div.style.cursor = "pointer";
+    div.style.backgroundColor = "grey";
 });
