@@ -76,4 +76,5 @@ black.addEventListener('click', () => {
 // body.addEventListener('click', () => {
 //     colorBox.style.backgroundColor = "transparent";
 //     // colorBox.style.border = "2px solid black";
+    // colorBox.style.width = "200px"
 // });
