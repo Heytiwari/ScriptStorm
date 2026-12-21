@@ -1,17 +1,4 @@
-// let like = document.querySelector('#like');
 
-// like.addEventListener('click', function (event) {
-//     event.preventDefault();
-//     like.classList.toggle('active');
-
-//     let icon = like.querySelector('i');
-
-//     if (like.classList.contains('active')) {
-//         icon.classList.replace('fa-regular', 'fa-solid');
-//     } else {
-//         icon.classList.replace('fa-solid', 'fa-regular');
-//     }
-// });
 
 let like = document.querySelector('#like i');
 
@@ -41,41 +28,18 @@ const priceElement = document.querySelector(".sell-price");
 const decrement = document.querySelector('#decrement');
 const increment = document.querySelector('#increment');
 
-decrement.addEventListener('click', () => {
-    let counter = Number(count.innerText);
+function decrementLogic(mainPrice, counter, price, qty) {
 
     if (counter > 1) {
         count.innerText = counter - 1;
     }
 
-    let priceString = priceElement.innerText;
+    priceElement.innerText = `₹ ${Math.max(mainPrice, Math.floor(price / (qty + 1))).toLocaleString("en-IN")}`;
+}
 
-    for (let i = 0; i < priceString.length; i++) {
-        if (priceString[i] === "₹" || priceString[i] === ",") {
-            priceString = priceString.slice(0, i) + priceString.slice(i + 1);
-        }
-    }
+decrement.addEventListener('click', () => {
 
-
-    let price = Number(priceString);
-
-
-    console.log(priceString);
-    console.log(price);
-
-    let qty = Number(count.innerText)
-
-    priceElement.innerText = `₹ ${Math.floor(price / (qty + 1))}`;
-    
-});
-
-
-increment.addEventListener('click', () => {
     let counter = Number(count.innerText);
-
-    if (counter < 50) {
-        count.innerText = counter + 1;
-    }
 
     let priceString = priceElement.innerText;
 
@@ -92,7 +56,35 @@ increment.addEventListener('click', () => {
     // console.log(priceString);
     // console.log(price);
 
-    priceElement.innerText = `₹ ${price * Number(count.innerText)}`;
+    let qty = Number(count.innerText)
+
+    decrementLogic(14999, counter, price, qty);
+});
+
+
+increment.addEventListener('click', () => {
+    let counter = Number(count.innerText);
+
+    if (counter < 4) {
+        count.innerText = counter + 1;
+        let priceString = priceElement.innerText;
+
+        for (let i = 0; i < priceString.length; i++) {
+            if (priceString[i] === "₹" || priceString[i] === ",") {
+                priceString = priceString.slice(0, i) + priceString.slice(i + 1);
+            }
+        }
+
+
+        let price = Number(priceString);
+
+
+        // console.log(priceString);
+        // console.log(price);
+
+
+        priceElement.innerText = `₹ ${(price * Number(count.innerText)).toLocaleString("en-IN")}`;
+    }
 
 });
 
