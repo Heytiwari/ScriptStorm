@@ -24,10 +24,10 @@ red.style.backgroundColor = "red";
 red.style.cursor = "pointer";
 
 
-red.addEventListener('click', () => {
-    colorBox.style.backgroundColor = "red";
-    colorBox.style.border = "2px solid red";
-});
+// red.addEventListener('click', () => {
+//     colorBox.style.backgroundColor = "red";
+//     colorBox.style.border = "2px solid red";
+// });
 
 
 let blue = document.querySelector(".blue")
@@ -39,10 +39,10 @@ blue.style.border = "none";
 blue.style.backgroundColor = "blue";
 blue.style.cursor = "pointer";
 
-blue.addEventListener('click', () => {
-    colorBox.style.backgroundColor = "blue";
-    colorBox.style.border = "2px solid blue";
-});
+// blue.addEventListener('click', () => {
+//     colorBox.style.backgroundColor = "blue";
+//     colorBox.style.border = "2px solid blue";
+// });
 
 let grey = document.querySelector(".grey")
 
@@ -53,10 +53,10 @@ grey.style.border = "none";
 grey.style.backgroundColor = "grey";
 grey.style.cursor = "pointer";
 
-grey.addEventListener('click', () => {
-    colorBox.style.backgroundColor = "grey";
-    colorBox.style.border = "2px solid grey";
-});
+// grey.addEventListener('click', () => {
+//     colorBox.style.backgroundColor = "grey";
+//     colorBox.style.border = "2px solid grey";
+// });
 
 let black = document.querySelector(".black")
 
@@ -67,10 +67,10 @@ black.style.border = "none";
 black.style.backgroundColor = "black";
 black.style.cursor = "pointer";
 
-black.addEventListener('click', () => {
-    colorBox.style.backgroundColor = "black";
-    colorBox.style.border = "2px solid black";
-});
+// black.addEventListener('click', () => {
+//     colorBox.style.backgroundColor = "black";
+//     colorBox.style.border = "2px solid black";
+// });
 
 
 // let body = document.querySelector("body");
@@ -79,6 +79,17 @@ black.addEventListener('click', () => {
 //     // colorBox.style.border = "2px solid black";
 // colorBox.style.width = "200px"
 // });
+
+
+let buttons = document.querySelectorAll(".btn-group button");
+
+buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+        colorBox.style.backgroundColor = button.className;
+        colorBox.style.border = `2px solid ${button.className}`;
+    });
+});
+
 
 
 let resetBtn = document.querySelector(".reset");
