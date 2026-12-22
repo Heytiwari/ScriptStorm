@@ -10,7 +10,7 @@ let btnGroup = document.querySelector(".btn-group");
 btnGroup.style.marginTop = "30px";
 btnGroup.style.display = "flex";
 btnGroup.style.justifyContent = "center";
-btnGroup.style.alignItem = "center";
+btnGroup.style.alignItems = "center";
 btnGroup.style.gap = "20px"
 
 
@@ -77,5 +77,36 @@ black.addEventListener('click', () => {
 // body.addEventListener('click', () => {
 //     colorBox.style.backgroundColor = "transparent";
 //     // colorBox.style.border = "2px solid black";
-    // colorBox.style.width = "200px"
+// colorBox.style.width = "200px"
 // });
+
+
+let resetBtn = document.querySelector(".reset");
+
+resetBtn.style.marginTop = "20px";
+resetBtn.style.width = "23%";
+resetBtn.style.height = "30px";
+resetBtn.style.border = "2px solid rgb(17, 88, 210)";
+resetBtn.style.backgroundColor = "transparent";
+resetBtn.style.borderRadius = "50px";
+resetBtn.style.color = "rgb(17, 88, 210)";
+resetBtn.style.fontWeight = "bold";
+resetBtn.style.cursor = "pointer";
+resetBtn.style.transition = "all 1s ease"
+
+
+resetBtn.addEventListener('click', () => {
+    colorBox.style.backgroundColor = "transparent";
+    colorBox.style.border = "2px solid black";
+});
+
+resetBtn.addEventListener('mouseover', () => {
+    resetBtn.style.backgroundColor = "rgb(17, 88, 210)";
+    resetBtn.style.color = "white";
+});
+
+resetBtn.addEventListener('mouseout', () => {
+    resetBtn.style.border = "2px solid rgb(17, 88, 210)";
+    resetBtn.style.backgroundColor = "transparent";
+    resetBtn.style.color = "rgb(17, 88, 210)";
+});
