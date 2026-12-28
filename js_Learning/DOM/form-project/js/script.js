@@ -50,9 +50,15 @@ form.addEventListener('submit', (e) => {
   const workMode = document.querySelector("#workMode").value;
 
   // hobbies
-  const hobbies = document.querySelectorAll("input[type='checkbox']:checked");
 
-  let selectedHobbies = [];
+  let hobbies = [];
+  document.querySelectorAll(".hobbies:checked").forEach((tag) => {
+    hobbies.push(tag.value);
+  });
+
+  // const hobbies = document.querySelectorAll("input[type='checkbox']:checked");
+
+  // let selectedHobbies = [];
 
 
   // selectedHobbies.filter((hobbi) => {
@@ -61,13 +67,11 @@ form.addEventListener('submit', (e) => {
   //     : selectedHobbies = selectedHobbies.filter((hobbie) => hobbie !== hobby.value);
   // });
 
-  hobbies.forEach((hobbi) => {
-    if (hobbi.checked === true) {
-      selectedHobbies.push(hobbi.value);
-    }
-  });
-
-  let toString = selectedHobbies.toString();
+  // hobbies.forEach((hobbi) => {
+  //   if (hobbi.checked === true) {
+  //     selectedHobbies.push(hobbi.value);
+  //   }
+  // });
   
   // resume
   const resume = document.querySelector("#resume");
@@ -133,7 +137,7 @@ const applicationDate = document.querySelector("#applicationDate").value;
   console.log(preferredShift);
   console.log(workMode);
   // console.log(selectedHobbies);
-  console.log(toString);
+  // console.log(toString);
   console.log(resumeUpload);
   console.log(photo);
   console.log(uplodedCertificate);
