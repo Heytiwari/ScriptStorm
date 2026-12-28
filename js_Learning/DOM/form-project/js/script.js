@@ -2,11 +2,55 @@ const form = document.querySelector("#applicationForm");
 
 // console.log(form);
 
+const reset = () => {
+  document.querySelector("#firstName").value = "";
+  document.querySelector("#middleName").value = "";
+  document.querySelector("#lastName").value = "";
+  document.querySelector("#email").value = "";
+  document.querySelector("#mobile").value = "";
+  document.querySelector("#dob").value = "";
+  document.querySelector("#gender").value = "";
+  document.querySelector("#maritalStatus").value = "";
+  document.querySelector("#nationality").value = "";
+  document.querySelector("#bloodGroup").value = "";
+  document.querySelector("#currentAddress").value = "";
+  document.querySelector("#city").value = "";
+  document.querySelector("#state").value = "";
+  document.querySelector("#pinCode").value = "";
+  document.querySelector("#permanentAddress").value = "";
+  document.querySelector("#qualification").value = "";
+  document.querySelector("#course").value = "";
+  document.querySelector("#college").value = "";
+  document.querySelector("#passingYear").value = "";
+  document.querySelector("#percentage").value = "";
+  document.querySelector("#additionalCourse").value = "";
+  document.querySelector("#jobPosition").value = "";
+  document.querySelector("#employmentType").value = "";
+  document.querySelector("#experience").value = "";
+  document.querySelector("#company").value = "";
+  document.querySelector("#currentSalary").value = "";
+  document.querySelector("#expectedSalary").value = "";
+  document.querySelector("#noticePeriod").value = "";
+  document.querySelector("#joiningDate").value = "";
+  document.querySelector("#technicalSkills").value = "";
+  document.querySelector("#preferredLocation").value = "";
+  document.querySelectorAll("input[type='radio']:checked").forEach((tag) => {
+    tag.checked = false;
+  });
+  document.querySelectorAll(".hobbies:checked").forEach((tag) => {
+    tag.checked = false;
+  });
 
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
-  // console.log("successfully");
+  const agreed = document.querySelector("#declaration");
 
+  if (agreed) {
+    agreed.checked = false;
+  }
+
+  document.querySelector("#submitForm").disabled = true;
+};
+
+const employeeForm = () => {
   const firstName = document.querySelector("#firstName").value;
   const middleName = document.querySelector("#middleName").value;
   const lastName = document.querySelector("#lastName").value;
@@ -72,76 +116,100 @@ form.addEventListener('submit', (e) => {
   //     selectedHobbies.push(hobbi.value);
   //   }
   // });
-  
+
   // resume
   const resume = document.querySelector("#resume");
 
   let resumeUpload = resume.files[0];
-  
-//photo
 
-const profilePhoto = document.querySelector("#profilePhoto");
+  //photo
 
-let photo = profilePhoto.files[0];
+  const profilePhoto = document.querySelector("#profilePhoto");
 
-
-//  certificates
-
-const certificates = document.querySelector("#certificates");
-
-let uplodedCertificate = certificates.files[0];
-
-// portfolio
-
-const portfolio = document.querySelector("#portfolio").value;
-
-// signature
-
-const signature = document.querySelector("#signature").value;
-
-// signature
-
-const applicationDate = document.querySelector("#applicationDate").value;
+  let photo = profilePhoto.files[0];
 
 
-  console.log(firstName + " " + middleName + " " + lastName);
-  console.log(email);
-  console.log(mobile);
-  console.log(dob);
-  console.log(gender);
-  console.log(maritalStatus);
-  console.log(nationality);
-  console.log(bloodGroup);
-  console.log(currentAddress);
-  console.log(city);
-  console.log(state);
-  console.log(pinCode);
-  console.log(permanentAddress);
-  console.log(qualification);
-  console.log(course);
-  console.log(college);
-  console.log(passingYear);
-  console.log(percentage);
-  console.log(additionalCourse);
-  console.log(jobPosition);
-  console.log(employmentType);
-  console.log(experience);
-  console.log(company);
-  console.log(currentSalary);
-  console.log(expectedSalary);
-  console.log(noticePeriod);
-  console.log(joiningDate);
-  console.log(technicalSkills);
-  console.log(preferredLocation);
-  console.log(location);
-  console.log(preferredShift);
-  console.log(workMode);
-  // console.log(selectedHobbies);
-  // console.log(toString);
-  console.log(resumeUpload);
-  console.log(photo);
-  console.log(uplodedCertificate);
-  console.log(portfolio);
-  console.log(signature);
-  console.log(applicationDate);
+  //  certificates
+
+  const certificates = document.querySelector("#certificates");
+
+  let uplodedCertificate = certificates.files[0];
+
+  // portfolio
+
+  const portfolio = document.querySelector("#portfolio").value;
+
+  // signature
+
+  const signature = document.querySelector("#signature").value;
+
+  // signature
+
+  const applicationDate = document.querySelector("#applicationDate").value;
+
+  const agreed = document.querySelector("#declaration");
+  const submitForm = document.querySelector("#submitForm");
+
+  submitForm.disabled = true;
+
+  agreed.addEventListener("change", () => {
+    // submitForm.disabled = !agreed.checked;
+    if (agreed.checked === true) {
+      submitForm.disabled = false;
+    } else {
+      submitForm.disabled = true;
+    }
+  });
+
+  const employeeDetails = {
+    FullName: firstName + " " + middleName + " " + lastName,
+    Email: email,
+    Mobile: mobile,
+    DOB: dob,
+    Gender: gender,
+    MaritalStatus: maritalStatus,
+    Nationality: nationality,
+    BloodGroup: bloodGroup,
+    CurrentAddress: currentAddress,
+    City: city,
+    State: state,
+    Pin: pinCode,
+    PermanentAddress: permanentAddress,
+    Qualification: qualification,
+    Course: course,
+    Collage: college,
+    PassingYear: passingYear,
+    Percentage: percentage,
+    AdditionalCourse: additionalCourse,
+    JobPosition: jobPosition,
+    EmploymentType: employmentType,
+    Experience: experience,
+    Company: company,
+    CurrentSalary: currentSalary,
+    ExpectedSalary: expectedSalary,
+    NoticePeriod: noticePeriod,
+    JoiningDate: joiningDate,
+    TechnicalSkills: technicalSkills,
+    PreferredLocation: preferredLocation,
+    Location: location,
+    PreferredShift: preferredShift,
+    WorkMode: workMode,
+    ResumeUpload: resumeUpload,
+    Photo: photo,
+    UplodedCertificate: uplodedCertificate,
+    Portfolio: portfolio,
+    Signature: signature,
+    ApplicationDate: applicationDate
+  }
+
+  console.log(employeeDetails);
+
+};
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  // console.log("successfully");
+  employeeForm();
+  reset();
+
 });
