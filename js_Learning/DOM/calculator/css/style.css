@@ -26,6 +26,7 @@ body{
     padding: 30px 20px;
     border-radius: 20px;
     color: #8f9193;
+    overflow: hidden;
 }
 .numbers{
     display: grid;
@@ -35,7 +36,7 @@ body{
     margin-top: 20px;
     padding-bottom: 20px;
 }
-button{
+    button{
     border: none;
 }
 .ac-button{
