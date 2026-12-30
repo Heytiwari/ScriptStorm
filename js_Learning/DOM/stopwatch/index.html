@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div class="stopwatch">
+
+        <div class="header">
+            <h1>STOPWATCH</h1>
+            <p>Track your time precisely</p>
+        </div>
+
+        <div class="timer">
+            <span id="minutes">00</span>
+            <span class="colon">:</span>
+            <span id="seconds">00</span>
+            <span class="colon">:</span>
+            <span id="milliseconds">00</span>
+        </div>
+
+        <div class="status stopped" id="status">
+            <span class="dot"></span>
+            <span id="statusText">STOPPED</span>
+        </div>
+
+        <div class="buttons">
+            <button class="start" id="start">Start</button>
+            <button class="reset" id="reset">Reset</button>
+            <button class="stop" id="stop">Stop</button>
+        </div>
+
+        <div class="footer">
+            <p>TIME IS PRECIOUS</p>
+        </div>
+
+    </div>
+
+    <!-- Stop Popup Container -->
+    <div class="popup-container" id="popup">
+
+        <div class="popup">
+
+            <div class="popup-header">
+                <h2>Stopwatch Summary</h2>
+                <span class="close" id="close">&times;</span>
+            </div>
+
+            <div class="popup-status">
+                <span class="dot"></span>
+                Stopwatch Stopped
+            </div>
+
+            <div class="final-time">
+                <p>Final Time</p>
+                <h1 id="finalTime">00:00:00</h1>
+            </div>
+
+            <div class="details">
+
+                <div class="detail-card">
+                    <p>Total Minutes</p>
+                    <h3 id="totalMinutes">0</h3>
+                </div>
+
+                <div class="detail-card">
+                    <p>Total Seconds</p>
+                    <h3 id="totalSeconds">0</h3>
+                </div>
+
+                <div class="detail-card">
+                    <p>Milliseconds</p>
+                    <h3 id="totalMilliseconds">0</h3>
+                </div>
+
+                <div class="detail-card">
+                    <p>Status</p>
+                    <h3 class="stopped-text">STOPPED</h3>
+                </div>
+
+            </div>
+
+            <button class="close-btn" id="closeBtn">Close Summary</button>
+
+        </div>
+
+    </div>
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
