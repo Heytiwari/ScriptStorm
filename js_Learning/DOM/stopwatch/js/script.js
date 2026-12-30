@@ -5,14 +5,26 @@ let minutes = 0;
 let timerInterval;
 
 const display = () => {
-    document.querySelector("#minutes").innerText =
+    let min = document.querySelector("#minutes").innerText =
         (minutes >= 10) ? minutes : `0${minutes}`;
 
-    document.querySelector("#seconds").innerText =
+    let sec = document.querySelector("#seconds").innerText =
         (second >= 10) ? second : `0${second}`;
 
-    document.querySelector("#milliseconds").innerText =
+    let ms = document.querySelector("#milliseconds").innerText =
         (millisecond >= 10) ? millisecond : `0${millisecond}`;
+
+    // Popup Final Time
+    document.querySelector("#minutes").innerText = min;
+    document.querySelector("#seconds").innerText = sec;
+    document.querySelector("#milliseconds").innerText = ms;
+
+    document.querySelector("#finalTime").innerText = `${min}:${sec}:${ms}`; minutes;
+
+    // Popup Details
+    document.querySelector("#totalMinutes").innerText = minutes;
+    document.querySelector("#totalSeconds").innerText = second;
+    document.querySelector("#totalMilliseconds").innerText = millisecond;
 };
 
 const startTimer = () => {
@@ -33,7 +45,7 @@ const startTimer = () => {
             second = 0;
         }
         display();
-    }, 50);
+    }, 10);
 };
 
 const stopTimer = () => {
@@ -42,7 +54,7 @@ const stopTimer = () => {
 };
 
 const popupCloseBtn = () => {
-        document.querySelector("#popup").style.display = "none";
+    document.querySelector("#popup").style.display = "none";
 };
 
 document.querySelector("#start").addEventListener('click', () => {
@@ -53,7 +65,7 @@ document.querySelector("#start").addEventListener('click', () => {
 document.querySelector("#stop").addEventListener('click', () => {
     stopTimer();
     document.querySelector("#popup").style.display = "block";
-    
+    display();
 });
 
 document.querySelector("#reset").addEventListener('click', () => {
@@ -72,6 +84,5 @@ document.querySelector("#close").addEventListener('click', () => {
 document.querySelector("#closeBtn").addEventListener('click', () => {
     popupCloseBtn();
 });
-
 
 
