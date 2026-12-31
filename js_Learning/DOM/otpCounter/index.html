@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+
+    <div class="otp-card">
+        <div class="otp-timer-box">
+
+            <div class="timer">
+                <span class="clock">◷</span>
+                <span>OTP expires in</span>
+                <strong id="timer">02:00</strong>
+            </div>
+
+            <button class="resend-btn" id="resendBtn" disabled>
+                ↻ &nbsp; Resend OTP
+            </button>
+
+            <p id="time" class="resend-text">
+                Resend OTP in <span id="resendTimer">02:00</span> seconds
+            </p>
+
+        </div>
+    </div>
+
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
