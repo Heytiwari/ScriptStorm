@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+body > div {
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.question-title{
+    display: flex;
+    font-size: 24px;
+    color: #222;
+    font-weight: bold;
+    gap: 10px;
+}
+
+h4 {
+    font-size: 24px;
+    color: #222;
+    text-transform: capitalize;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eeeeee;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+li:hover {
+    border-color: #667eea;
+    background-color: #f5f6ff;
+    transform: translateX(4px);
+}
+
+li input {
+    width: 18px;
+    height: 18px;
+    accent-color: #667eea;
+    cursor: pointer;
+}
+
+li span {
+    font-size: 16px;
+    color: #444;
+    cursor: pointer;
+}
+
+li:has(input:checked) {
+    border-color: #667eea;
+    background-color: #f0f1ff;
+}
+
+li:has(input:checked) span {
+    color: #5266d5;
+    font-weight: 600;
+}
+
+body > div > div:last-child {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+button {
+    flex: 1;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #5266d5;
+    transform: translateY(-2px);
+}
+
+#btn-preview {
+    background: #e9eaf0;
+    color: #333;
+}
+
+#btn-preview:hover {
+    background: #d8d9e2;
+}
+
+@media (max-width: 480px) {
+    body > div {
+        padding: 25px 20px;
+    }
+
+    h4 {
+        font-size: 21px;
+    }
+
+    li {
+        padding: 14px;
+    }
+}
